@@ -156,3 +156,5 @@ marks = {
     "english" : 90,
     "sanskrit" : 100,
 }
+
+
