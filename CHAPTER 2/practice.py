@@ -1,4 +1,5 @@
-#Varible
+# ------- Varible ------- #
+
 #create a varible name and store your name to it.print it
 name = "Anuja"
 print(name)
@@ -15,7 +16,8 @@ sum = num1 + num2
 print(sum)
 
 
-#Datatype
+# ------- Datatype -------- #
+
 #for each varible identify the datatype using type()
 int = 10
 print(type(int))
@@ -64,7 +66,8 @@ num2 = 8
 print(num1 / num2)
 
 
-#User Input
+# ------- User Input -------- #
+
 name = input("Enter your name :")
 print("welcome",name)
 
@@ -91,7 +94,7 @@ y = temp
 print(x)
 print(y)
 
-#Modules
+# ------- Modules ------- #
 #import the math module and find sq root of 25
 import math
 print(math.sqrt(25))
@@ -111,7 +114,3 @@ print("Name :",name)
 print("Age :",age)
 print("City :",city)
 print("College :",college)
-
-
-
-

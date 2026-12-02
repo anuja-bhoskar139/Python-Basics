@@ -1,3 +1,13 @@
+# ------ DICTIONARY ------ #              (mutable)
+
+# Dictionary are used to store data vaules in Key-Value Pair.
+
+# Ther are unordered and don't allow duplicate keys
+# Dictionary function : reffer from list
+# Dictionary methods : d.keys(), d.value(), d.items(), d.get(), d.update(), d.pop(), d.popitem(), d.clear(), d.copy(), d.setdefault(), d.fromkeys()
+
+
+
 dict = {}     #empty dictionary
 
 info = {
@@ -156,5 +166,3 @@ marks = {
     "english" : 90,
     "sanskrit" : 100,
 }
-
-

@@ -1,3 +1,11 @@
+# --------- SETS ---------- #
+
+#set is the collection of well deifine or multiple unique elements and it dosen't contain duplicate value.
+# Sets are unordered collection of elements and it is mutable but it dosen't support indexing and slicing.
+# Sets functions : len(), max(), min(), sum(), sorted(), set(), any(), all(), enumerate(), reversed(), filter(), map(), id()
+# Sets methods : add(), update(), remove(), discard(), pop(), clear(), copy(), union(), intersection(), difference(), symmetric_difference(), intersection_update(), difference_update(), symmetric_difference_update(), isdisjoint(), issubset(), issuperset()
+
+
 # most imp concept to know in sets which will also asked by the interviewer
 # how to create empty set ??????
 # remember!!!! that sets and dictionary both are enclosed with curly braces {}
@@ -77,7 +85,7 @@ s = {}
 print(type(s)) # <class 'dict'> 
 
 # 5) Can youn change the values inside a list which is containing in set S?   S = {8, 7, 12, "harry", [1,2] } 
-# ans : there are two imp concept here, first we cant add list in set and second we cant change the set5 as it immutable
+# ans : there are two imp concept here, first we cant add list in set and second we cant change the set as it is immutable.
 
 # 6)create the sets of five numbers and print it
 s = {1,4,2,5,6}

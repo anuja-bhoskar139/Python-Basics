@@ -1,4 +1,16 @@
-#Create a tuple containing 5 integers
+# ------  TUPLE ------- #           (immutable)
+
+# Tuple is a collection of items
+# Tuple Function : len(), max(), min(), sum(), etc.....
+# Tuple Method : there are only 2 built-in tuple methods beacuse they are immuatble (we cant change tuple once we create it)
+#               1) t.count()
+#               2) t.index()
+
+
+# emtpy tuple
+t = ()
+
+# Create a tuple containing 5 integers
 t1 = (1,2,3,4,5)
 print(t1)
 
@@ -107,8 +119,3 @@ for item in elements :
 #create a tuple of your favorite subject and print the last subject
 fav_subjects = ("programming","apttitude","maths","CAD")
 print(fav_subjects[3])
-
-
-
-
-

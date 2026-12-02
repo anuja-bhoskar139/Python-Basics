@@ -1,0 +1,21 @@
+# ------- MODULE -------- #
+
+# Module is a pyhton file(.py) containing reusable code which is wrriten by you or someone else.
+# types - 1) Built in module(pre installed in python)  2) External module(need to install using pip)    3)User define module which is define by user (eg. variable,function,classes)
+# pip is package manager(sets of module) in python used to install module on system ( pip is command line tool)
+
+# REPL (read evaluate print loop) ------> as we type "Python" on terminal we can perform multiple operation followed by repl
+
+
+# -------- COMMENTS -------- # 
+
+ # types : 1) single line -------> written using hash symbol (#)
+ #         2) multi line comments --------> written using triple single quotes ('''  ''')
+ # shortcut key for commenting and uncommenting -------> ctrl + /
+
+
+
+
+
+
+

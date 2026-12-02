@@ -49,4 +49,3 @@ print("No Space :",no_espace)
 print("Uppercase :",uppercase) 
 print("Lowercase :",lowercase) 
 print("Title Case :",title) 
-

@@ -1,3 +1,11 @@
+# ------ LIST-- #             (mutable)
+
+# List are container who store a set of values of any datatype. It have indexing like strings.
+# It enclosed in square bracket [].
+# List Functions : len(), max(), min(), sum(), sorted(), list(), any(), all(), enumerate(), reversed(), filter(), map(), id()
+# List Methods : l.sort(), l.reverse(), l.append(), l.insert( , )[ex:postion,value], l.extend(), l.remove(), l.pop(), l.clear(),etc...
+
+
 #create a list of 5 fruits and print it
 fruits = ["apple","mango","banana","orange","graphes"]
 print(fruits)
@@ -134,8 +142,3 @@ if(copy_list3 == list3):
     print("list 3 is Palindrome")
 else:
     print("list 3 is NOT Palindrome")
-
-
-
-
-

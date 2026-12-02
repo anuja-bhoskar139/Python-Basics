@@ -1,4 +1,29 @@
-#take a string and print its length
+# ------ STRING ------ #         (immutable)
+
+# string is a sequence of charcter enclosed in single, double or triple quotes.
+# 1. String Indexing : (positive indexing) starts from 0 always , (negative indexing) starts from -1.
+# 2. String Slicing : syntax - [start : end]
+# 3. Slicing with skip value : 
+#    other advanced slicing techniques : word = "amazing"
+#                                        word = [:7]    *remember - left side is not given (use 0)                  [0:7]
+#                                        word = [0:]    *remember - right side is not given (use length of string)  [0:7]
+
+# STRING FUNCTION #
+# len(), max(), min(), sorted(), ord(), chr(), str(), enumerate() 
+
+# STRING METHODS #
+#  string.endswith(" "), s.count(" "),s.capitalize(), s.lower(),s.upper(),
+# s.title(), s.strip(), s.replace(), s.split(), s.find(), s.isalpha(), s.isdigit(), s.isalnum(), etc..
+
+# Reverse string : syntax - [::-1]
+
+# program practice 
+
+# empty string
+s = ""
+print(s)
+
+# take user input containing name and print its length
 name = input("Enter your name :")
 print(len(name))
 
